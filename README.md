@@ -51,7 +51,6 @@ The [Releases](https://github.com/unpins/lame/releases) page has standalone bina
 ## Build notes
 
 - Single upstream CLI (`lame`); `libmp3lame` is linked in statically.
-- **Windows:** built with mingw-w64.
 - The ID3 tag options (`--tt`, `--ta`, `--tl`, `--id3v2-utf16`,
   `--id3v2-latin1`, …) accept accented text on Linux, macOS and Windows alike;
   the text is read in the character set your shell uses.
