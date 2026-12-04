@@ -77,6 +77,7 @@
     ulib.mkStandaloneFlake {
       inherit self;
       name = "lame";
+      license = "LGPL-2.0-or-later";
 
       # Build via the unpin-llvm engine + emit a bitcode multicall module.
       engine = "unpin-llvm";
